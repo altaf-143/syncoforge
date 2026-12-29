@@ -1,0 +1,9 @@
+.sf-notice{display:block;background:#164fee;color:white;text-align:center;padding:11px 20px;font-size:.93rem;font-weight:650;overflow-wrap:anywhere}
+.sf-notice a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.sf-preview{position:fixed;left:12px;bottom:14px;max-width:75vw;background:#fff;border:1px solid #bdcdf7;border-radius:14px;padding:11px 17px;font-weight:700;color:#0a2159;z-index:999;font-size:.89rem;box-shadow:0 8px 30px #051d5633}
+.sf-preview a{color:#1847ca}
+body[data-custom-logo] .logo img,body[data-custom-logo] .guide-bar img{object-fit:contain;filter:none}
+main h1,main h2,main h3,main p,main li,#nav .mega a,.contact-links a,.legal a{overflow-wrap:anywhere}
+.legal div:empty{display:none}
+.sculpture img{height:auto}
+
